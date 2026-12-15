@@ -47,6 +47,12 @@ app.*.map.json
 # Widget Preview related
 .widget_preview/
 
+# Flutter generated metadata / env
+.metadata
+.flutter-plugins
+flutter_export_environment.sh
+.claude/
+
 # Markdown (keep README.md)
 *.md
 !README.md
